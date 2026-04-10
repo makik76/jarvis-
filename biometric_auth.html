@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA SECURE - Face Verification</title>
+    <link rel="stylesheet" href="auth_style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="shield-icon">?</div>
+            <h1 class="title">AURA SECURE</h1>
+        </header>
+        
+        <main class="verification-container">
+            <div class="camera-frame">
+                <video id="videoElement" autoplay playsinline></video>
+                <div class="progress-ring">
+                    <svg class="progress-svg" width="320" height="320">
+                        <circle class="progress-bg" cx="160" cy="160" r="150"></circle>
+                        <circle class="progress-bar" cx="160" cy="160" r="150"></circle>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="status-container">
+                <h2 id="statusText">Analyzing biometric data...</h2>
+                <p id="instructionText">Please position your face within the frame</p>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-bar-container">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="progress-percentage" id="progressPercentage">48%</span>
+            </div>
+            
+            <div class="controls">
+                <button class="voice-button" id="voiceButton">
+                    <span class="voice-icon">?</span>
+                    Voice feedback active
+                </button>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <button class="action-button" id="sendElementButton">Send element</button>
+            <button class="action-button primary" id="sendButton">Send</button>
+        </footer>
+    </div>
+    
+    <script src="auth_script.js"></script>
+</body>
+</html>
